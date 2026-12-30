@@ -2,11 +2,18 @@
 
 This catalog groups the work in this repository by the engineering skill it demonstrates. Projects are intentionally small enough to review, run, and discuss in an interview.
 
+## Security
+
+| Project | What it demonstrates | Stack |
+| --- | --- | --- |
+| [authlog-sentinel](https://github.com/Zirphaz/authlog-sentinel) | Detection of brute force, password spraying, and credential stuffing in Linux and Windows logon events, mapped to MITRE ATT&CK | Python, pytest, GitHub Actions |
+| [config-sentinel](https://github.com/Zirphaz/config-sentinel) | Checks for insecure settings in OpenSSH, Docker, Compose, and GitHub Actions files, with CWE mapping and SARIF output | Python, PyYAML, pytest, GitHub Actions |
+
 ## Main case study
 
 | Project | Engineering focus | Stack |
 | --- | --- | --- |
-| [ZirphasOS](https://github.com/Zirphaz/zirphas-os) | Transactional repair-order workflow, RBAC, versioned estimates, inventory, payments, and PostgreSQL concurrency | Python, FastAPI, PostgreSQL, SQLAlchemy, Alembic, Docker |
+| [ZirphasOS](https://github.com/Zirphaz/zirphas-os) | Transactional repair-order workflow, RBAC, login throttling, security logs, versioned estimates, inventory, payments, and PostgreSQL concurrency | Python, FastAPI, PostgreSQL, SQLAlchemy, Alembic, Docker |
 
 ## Applications and integrations
 

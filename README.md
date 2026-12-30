@@ -1,42 +1,58 @@
 # Samuel Ferreira
 
-I am a Systems Analysis and Development student in Brazil, focused on back-end services, full-stack applications, and software that supports real business workflows.
+I am a Systems Analysis and Development student in Brazil, specializing in **defensive security**: detecting attacks in logs, finding insecure configurations, and building back-end services that are hard to misuse.
 
-My recent work covers API design, relational data modeling, authentication and authorization, transactional business rules, automated testing, and Windows-friendly developer tooling. I care about clear documentation and about stating what a project has actually validated.
+I come to security from back-end development in Python, so my projects cover both sides: tools that find problems, and an application where the controls are implemented and tested.
 
 [Portfolio](https://zirphaz.github.io/Zirphaz/) · [LinkedIn](https://www.linkedin.com/in/samuelferreira-dev/) · [Project catalog](PROJECTS.md) · [English resume](Samuel_Ferreira_Resume_2026.pdf)
 
-## Selected work
+## Security projects
 
-### [ZirphasOS — repair shop management](https://github.com/Zirphaz/zirphas-os)
+### [authlog-sentinel — attack detection in authentication logs](https://github.com/Zirphaz/authlog-sentinel)
 
-A FastAPI and PostgreSQL application that models a repair order from intake to paid delivery.
+A Python command line tool with no dependencies that reads Linux and Windows logon events and reports credential attacks.
 
-- Role-based access for administrators, receptionists, and technicians
-- Versioned estimates and controlled state transitions
-- Transactional inventory and payment operations
-- Customer tracking links stored as hashes
-- 68 automated tests, including PostgreSQL concurrency cases
+- Detects brute force, password spraying, distributed attacks on one account, and logins that succeed after repeated failures
+- Maps each finding to MITRE ATT&CK T1110 and suggests the next step
+- Writes an HTML report, and treats log content as hostile input
+- Reads the JSON security events written by ZirphasOS, so the application and the detector work together
 
-### [Portfolio engineering projects](PROJECTS.md)
+### [config-sentinel — insecure configuration scanner](https://github.com/Zirphaz/config-sentinel)
 
-Small, focused implementations that document front-end work, service integrations, automation, and interactive systems. Each project includes its scope, limitations, and reproducible commands where applicable.
+A Python command line tool that checks `sshd_config`, Dockerfiles, Docker Compose files, and GitHub Actions workflows.
+
+- 23 rules with severity, CWE, exact line, and suggested fix
+- Text, JSON, and SARIF output, and a GitHub Action that can gate a pipeline
+- Never prints the secrets it finds
+
+### [ZirphasOS — an application with security controls](https://github.com/Zirphaz/zirphas-os)
+
+A FastAPI and PostgreSQL repair shop system that shows secure development in a complete product.
+
+- Argon2 password hashing, short-lived tokens with revocation, and role-based access
+- Login throttling and structured security logs
+- Uploaded photos are validated and re-encoded, and customer tracking links are stored as hashes
+- Static analysis (ruff, bandit) and dependency auditing (pip-audit) in CI
+- Automated tests, including PostgreSQL concurrency cases
+
+Other work, including front-end projects, integrations, and automation, is in the [project catalog](PROJECTS.md).
 
 ## Technical focus
 
 | Area | Tools and practices |
 | --- | --- |
-| Back end | Python, FastAPI, Go, Node.js, REST APIs, JWT, RBAC |
-| Front end | React, JavaScript, TypeScript, HTML, CSS, responsive interfaces |
+| Detection | Log parsing, time-window rules, MITRE ATT&CK mapping |
+| Hardening | OpenSSH, Docker, Docker Compose, GitHub Actions, least privilege, CWE mapping |
+| Application security | Argon2, JWT revocation, RBAC, rate limiting, input validation, security headers |
+| Secure delivery | GitHub Actions, ruff, bandit, pip-audit, Dependabot, SARIF |
+| Back end | Python, FastAPI, Go, Node.js, REST APIs |
 | Data | PostgreSQL, SQLAlchemy, SQLite, migrations, transactions |
-| Delivery | Docker, GitHub Actions, Linux containers, Windows automation |
-| Quality | Pytest, Go tests, integration tests, concurrency tests, technical documentation |
-| Application security | Argon2 password hashing, token revocation, RBAC, ruff/bandit SAST and pip-audit in CI |
+| Front end | React, JavaScript, TypeScript, HTML, CSS |
 
 ## What I am studying
 
-I am completing a degree in **Systems Analysis and Development** and deepening my understanding of software architecture, data structures, databases, operating systems, networks, and software engineering practices. I use portfolio projects to turn those subjects into working systems that can be reviewed and tested.
+I am completing a degree in **Systems Analysis and Development** and studying networks, operating systems, log analysis, and secure software development. Each project documents its limitations, because knowing what a tool misses matters as much as knowing what it finds.
 
 ## Contact
 
-The best way to reach me about software roles or collaboration is through [LinkedIn](https://www.linkedin.com/in/samuelferreira-dev/).
+The best way to reach me about internships and junior roles in security or back-end development is through [LinkedIn](https://www.linkedin.com/in/samuelferreira-dev/).

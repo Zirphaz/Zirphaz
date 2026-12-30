@@ -3,8 +3,8 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Portfolio of Samuel Ferreira, a Systems Analysis and Development student building back-end services, full-stack applications, and practical automation.">
-    <title>Samuel Ferreira | Software Developer</title>
+    <meta name="description" content="Portfolio of Samuel Ferreira, a Systems Analysis and Development student specializing in defensive security, with Python tools for attack detection and configuration hardening.">
+    <title>Samuel Ferreira | Defensive Security and Python</title>
     <link rel="stylesheet" href="styles.css">
   </head>
   <body>
@@ -24,11 +24,11 @@
     <main>
       <section class="hero" id="home">
         <div class="hero-content">
-          <p class="eyebrow">Software Developer · Systems Analysis and Development</p>
-          <h1>Business software, back-end services, and practical web products.</h1>
+          <p class="eyebrow">Defensive Security · Systems Analysis and Development</p>
+          <h1>Security tools that detect attacks and find insecure configurations.</h1>
           <p class="hero-text">
-            I build applications around real workflows: authenticated APIs, relational data, transaction-safe business rules,
-            responsive interfaces, automation, and tests that make the behavior reviewable.
+            I come from back-end development and am specializing in defensive security. I build Python tools for log analysis and
+            hardening, and apply the same controls in a complete application: strong authentication, least privilege, and audit logs.
           </p>
           <div class="hero-actions">
             <a class="button primary" href="https://github.com/Zirphaz" target="_blank" rel="noreferrer">View GitHub</a>
@@ -37,23 +37,26 @@
         </div>
 
         <aside class="profile-panel" aria-label="Professional summary">
-          <div class="profile-initials" aria-hidden="true">SF</div>
+          <div class="profile-photo">
+            <span aria-hidden="true">SF</span>
+            <img src="https://avatars.githubusercontent.com/u/201814393?s=640" alt="Samuel Ferreira" width="640" height="640" onerror="this.remove()">
+          </div>
           <div>
             <h2>Samuel Ferreira</h2>
-            <p>Software development student in Brazil</p>
+            <p>Systems Analysis and Development student in Brazil</p>
           </div>
           <dl class="quick-facts">
             <div>
               <dt>Focus</dt>
-              <dd>Back end and full stack</dd>
+              <dd>Defensive security</dd>
             </div>
             <div>
               <dt>Core stack</dt>
-              <dd>Python, Go, React, SQL</dd>
+              <dd>Python, FastAPI, SQL, Docker</dd>
             </div>
             <div>
               <dt>Practice</dt>
-              <dd>APIs, data, tests, automation</dd>
+              <dd>Detection, hardening, secure APIs</dd>
             </div>
           </dl>
         </aside>
@@ -61,20 +64,20 @@
 
       <section class="metrics-strip" aria-label="Portfolio highlights">
         <article>
-          <strong>FastAPI</strong>
-          <span>layered APIs and role-based access</span>
+          <strong>Detection</strong>
+          <span>log analysis mapped to MITRE ATT&amp;CK</span>
         </article>
         <article>
-          <strong>PostgreSQL</strong>
-          <span>migrations, transactions, and concurrency</span>
+          <strong>Hardening</strong>
+          <span>OpenSSH, Docker, and pipeline checks</span>
         </article>
         <article>
-          <strong>React</strong>
-          <span>responsive interfaces and dashboards</span>
+          <strong>Secure APIs</strong>
+          <span>RBAC, throttling, and security logs</span>
         </article>
         <article>
-          <strong>Go</strong>
-          <span>services, queues, and resilient workflows</span>
+          <strong>Secure delivery</strong>
+          <span>SAST and dependency audits in CI</span>
         </article>
         <article>
           <strong>Testing</strong>
@@ -85,16 +88,16 @@
       <section class="section" id="about">
         <div class="section-heading">
           <p class="eyebrow">About</p>
-          <h2>Learning software engineering by building complete systems.</h2>
+          <h2>Learning security by building tools and defending a real application.</h2>
         </div>
         <div class="two-column">
           <p>
             I am completing a degree in Systems Analysis and Development. My portfolio is where I apply subjects such as
-            software architecture, databases, networks, operating systems, requirements, and secure development.
+            networks, operating systems, databases, software architecture, and secure development.
           </p>
           <p>
-            I prefer projects with clear domain rules and visible trade-offs. The documentation separates implemented behavior,
-            local validation, and future production work so that each claim can be checked against the code.
+            Each project documents what it detects and what it misses, because both matter in defense. The documentation separates
+            implemented behavior from future work so that each claim can be checked against the code.
           </p>
         </div>
       </section>
@@ -105,6 +108,14 @@
           <h2>Tools used across the portfolio.</h2>
         </div>
         <div class="skills-grid">
+          <article>
+            <h3>Detection and hardening</h3>
+            <p>Log parsing, time-window rules, MITRE ATT&amp;CK and CWE mapping, OpenSSH and container configuration, and SARIF.</p>
+          </article>
+          <article>
+            <h3>Application security</h3>
+            <p>Least privilege, Argon2 hashing, token revocation, rate limiting, input validation, secret management, and audit trails.</p>
+          </article>
           <article>
             <h3>Back-end development</h3>
             <p>Python, FastAPI, Go, Node.js, REST APIs, authentication, authorization, validation, and background workers.</p>
@@ -122,10 +133,6 @@
             <p>Pytest, Go tests, integration tests, GitHub Actions, Docker, Compose, technical writing, and reproducible setup.</p>
           </article>
           <article>
-            <h3>Security fundamentals</h3>
-            <p>Least privilege, password hashing, secret management, input validation, encrypted fields, and audit trails.</p>
-          </article>
-          <article>
             <h3>Additional experience</h3>
             <p>Automation, Discord integrations, commercial websites, Unreal Engine, Unity, and user-facing product communication.</p>
           </article>
@@ -141,16 +148,38 @@
           <article class="project">
             <span>01</span>
             <div>
-              <h3>ZirphasOS repair management</h3>
-              <p>A FastAPI and PostgreSQL system for repair intake, estimates, inventory, payments, customer tracking, and controlled order transitions.</p>
+              <h3>authlog-sentinel</h3>
+              <p>A command line tool that finds brute force, password spraying, and credential stuffing in Linux, Windows, and application logs, with an HTML report mapped to MITRE ATT&amp;CK.</p>
               <div class="project-tags">
-                <small>Python</small><small>FastAPI</small><small>PostgreSQL</small><small>Docker</small>
+                <small>Python</small><small>Log analysis</small><small>MITRE ATT&amp;CK</small><small>Blue team</small>
+              </div>
+              <a class="project-link" href="https://github.com/Zirphaz/authlog-sentinel" target="_blank" rel="noreferrer">Open repository</a>
+            </div>
+          </article>
+          <article class="project">
+            <span>02</span>
+            <div>
+              <h3>config-sentinel</h3>
+              <p>A scanner for insecure settings in OpenSSH, Docker, Compose, and GitHub Actions files, with 23 rules, suggested fixes, CWE mapping, and SARIF output.</p>
+              <div class="project-tags">
+                <small>Python</small><small>Hardening</small><small>Docker</small><small>CWE</small>
+              </div>
+              <a class="project-link" href="https://github.com/Zirphaz/config-sentinel" target="_blank" rel="noreferrer">Open repository</a>
+            </div>
+          </article>
+          <article class="project">
+            <span>03</span>
+            <div>
+              <h3>ZirphasOS repair management</h3>
+              <p>A FastAPI and PostgreSQL system for repair orders, inventory, and payments, with role-based access, login throttling, security logs, and automated security checks in CI.</p>
+              <div class="project-tags">
+                <small>FastAPI</small><small>PostgreSQL</small><small>RBAC</small><small>Docker</small>
               </div>
               <a class="project-link" href="https://github.com/Zirphaz/zirphas-os" target="_blank" rel="noreferrer">Open repository</a>
             </div>
           </article>
           <article class="project">
-            <span>02</span>
+            <span>04</span>
             <div>
               <h3>React business dashboard</h3>
               <p>A responsive dashboard with derived metrics, category comparisons, stock alerts, and project progress.</p>
@@ -161,7 +190,7 @@
             </div>
           </article>
           <article class="project">
-            <span>03</span>
+            <span>05</span>
             <div>
               <h3>Discord support ticket bot</h3>
               <p>A Node.js integration with slash commands, private ticket channels, staff permissions, logs, and interactive components.</p>
@@ -172,7 +201,7 @@
             </div>
           </article>
           <article class="project">
-            <span>04</span>
+            <span>06</span>
             <div>
               <h3>Market automation CLI</h3>
               <p>A Python and SQLite application for product records, inventory changes, sales, reports, and automated tests.</p>
@@ -183,7 +212,7 @@
             </div>
           </article>
           <article class="project">
-            <span>05</span>
+            <span>07</span>
             <div>
               <h3>Interactive movement systems</h3>
               <p>Prototype work for vehicle movement, animation, and interactive simulation in Unreal Engine and Unity.</p>
@@ -194,7 +223,7 @@
             </div>
           </article>
           <article class="project">
-            <span>06</span>
+            <span>08</span>
             <div>
               <h3>Rental website</h3>
               <p>A responsive site for a Brazilian apartment rental business, with unit filters, structured information, and a WhatsApp inquiry flow.</p>
@@ -222,8 +251,8 @@
       <section class="contact" id="contact">
         <div>
           <p class="eyebrow">Contact</p>
-          <h2>Open to software development opportunities.</h2>
-          <p>For roles, internships, or project discussions, contact me through LinkedIn.</p>
+          <h2>Open to security and back-end opportunities.</h2>
+          <p>For internships, junior roles, or project discussions, contact me through LinkedIn.</p>
         </div>
         <div class="contact-actions">
           <a class="button primary" href="https://www.linkedin.com/in/samuelferreira-dev/" target="_blank" rel="noreferrer">LinkedIn</a>
