@@ -10,18 +10,19 @@ I come to security from back-end development in Python, so my projects cover bot
 
 ### [authlog-sentinel — attack detection in authentication logs](https://github.com/Zirphaz/authlog-sentinel)
 
-A Python command line tool with no dependencies that reads OpenSSH logs and reports credential attacks.
+A Python command line tool with no dependencies that reads Linux and Windows logon events and reports credential attacks.
 
 - Detects brute force, password spraying, distributed attacks on one account, and logins that succeed after repeated failures
-- Maps each finding to MITRE ATT&CK T1110
+- Maps each finding to MITRE ATT&CK T1110 and suggests the next step
+- Writes an HTML report, and treats log content as hostile input
 - Reads the JSON security events written by ZirphasOS, so the application and the detector work together
 
 ### [config-sentinel — insecure configuration scanner](https://github.com/Zirphaz/config-sentinel)
 
-A Python command line tool that checks `sshd_config`, Dockerfiles, and Docker Compose files.
+A Python command line tool that checks `sshd_config`, Dockerfiles, Docker Compose files, and GitHub Actions workflows.
 
-- 18 rules with severity, CWE, exact line, and suggested fix
-- Text, JSON, and SARIF output, with an exit status that can gate a pipeline
+- 23 rules with severity, CWE, exact line, and suggested fix
+- Text, JSON, and SARIF output, and a GitHub Action that can gate a pipeline
 - Never prints the secrets it finds
 
 ### [ZirphasOS — an application with security controls](https://github.com/Zirphaz/zirphas-os)
@@ -41,7 +42,7 @@ Other work, including front-end projects, integrations, and automation, is in th
 | Area | Tools and practices |
 | --- | --- |
 | Detection | Log parsing, time-window rules, MITRE ATT&CK mapping |
-| Hardening | OpenSSH, Docker, Docker Compose, least privilege, CWE mapping |
+| Hardening | OpenSSH, Docker, Docker Compose, GitHub Actions, least privilege, CWE mapping |
 | Application security | Argon2, JWT revocation, RBAC, rate limiting, input validation, security headers |
 | Secure delivery | GitHub Actions, ruff, bandit, pip-audit, Dependabot, SARIF |
 | Back end | Python, FastAPI, Go, Node.js, REST APIs |
